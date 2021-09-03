@@ -1,2 +1,2 @@
-Welcome to the sec-335 wiki!
+Tech Journals for SEC-335 Ethical Hacking and Penetration
 > Week 1
