@@ -1,5 +1,8 @@
 # Activity 2.1 - Host Discovery
 ## Technical
+* `ping [IP address] -c 1` -- sends only one packet on the ping
+* one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50 and should have an output of a list fo "up IP addresses" into a sweep.txt file: `nmap -sP 10.0.5.2-50 > sweeptxt`
+* 
 
 ## Non-Technical
 
