@@ -14,4 +14,11 @@
 * `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0` -- change resigtry parameter fDenyTSConnections 1-10 on the remote computer
 * `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"` -- allow incoming RDP connection in the Widnows Firewall
 
+## How to Install Remmina
+* `echo 'deb http://ftp.debian.org/debian stretch-backports main' | sudo tee --append /etc/apt/sources.list.d/stretch-backports.list >> /dev/null`
+* `sudo apt update`
+* `sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-secret remmina-plugin-spice`
+
+
+
 
