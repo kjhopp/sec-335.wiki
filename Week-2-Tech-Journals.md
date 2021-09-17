@@ -10,8 +10,8 @@
 * 
 
 ## How to set up RDP via Powershell
-* `Enter-PSSession -ComputerName server.domain.local -Credential domainadministrator`
-* `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0`
-* `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
+* `Enter-PSSession -ComputerName server.domain.local -Credential domainadministrator`-- to connect to the server remotely
+* `Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0` -- change resigtry parameter fDenyTSConnections 1-10 on the remote computer
+* `Enable-NetFirewallRule -DisplayGroup "Remote Desktop"` -- allow incoming RDP connection in the Widnows Firewall
 
 
