@@ -6,8 +6,11 @@
 # Lab 2.2 - Port Scanning 
 
 ## NMap Flags and Techniques
-* `nmap -p [3389] [IP address of target]` -- this is an nmap scan against the RDP port
-* 
+* `nmap -p 3389 [IP address of target]` -- this is an nmap scan against the RDP port
+* `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just nmap port scan version detection
+* `nmap -A 3389 [IP address of target]` -- more info on the host and expose service
+* `nmap -p 1-6000 [IP address of target]` -- scan a range of ports
+
 
 ## How to set up RDP via Powershell
 * `Enter-PSSession -ComputerName server.domain.local -Credential domainadministrator`-- to connect to the server remotely
