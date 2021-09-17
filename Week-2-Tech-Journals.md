@@ -17,7 +17,7 @@
 
 # Port Scanning 1
 
-# Reflection
+## Reflection
 >  This lab was difficult for the second deliverable, but the rest were very simple and straightforward. The second deliverable consisted of creating a list of targets, list of popular TCP ports, and then adding enhancements like error checking, parameter, and option checking and output enhancements. It was difficult to find sources online that did not overcomplicate the process of error checking and handling and could not get it done initially but after a while we figured it out. I found that it was easier to go back to it and then move on and get the other deliverables done first so I could come back with a fresh mind to the problem. 
 
 # Port Scanning 2 
