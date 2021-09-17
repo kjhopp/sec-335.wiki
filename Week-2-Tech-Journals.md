@@ -1,6 +1,6 @@
 # Host Discovery
 * `ping [IP address] -c 1` -- sends only one packet on the ping
-* one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50 and should have an output of a list fo "up IP addresses" into a sweep.txt file: `nmap -sP 10.0.5.2-50 > sweeptxt`
+* one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50 and should have an output of a list of "up IP addresses" into a sweep.txt file: `nmap -sP 10.0.5.2-50 > sweeptxt`
 * ![image](https://user-images.githubusercontent.com/56058382/133714842-fda6f62a-6bd9-4a5b-ae48-e2399b0e49e1.png)
 * `for i in {2..50}; do ping -c 1 10.0.5.$i | grep 'from'; done > sweep.txt`-- same thing with fping
 * I noticed that there was only one ICMP packet in the results of deliverable 5 than in the ping and fping tests. There also were no TCP packets in the fping and ping Wireshark results.
@@ -11,6 +11,9 @@
 * NMap scans differ from when being an unprivileged user and a privileged user -- you will get more information in sudo
 * nmap -sn scan of the IP addresses 10.0.5.20-50 into a sweep.txt file:
 * ![image](https://user-images.githubusercontent.com/56058382/133716380-391f0001-e475-4f91-a825-8d30eb5f647d.png)
+
+## Reflections
+> This lab was a class activity, but since I was away from class that day I had to do this myself, which wasn't too bad, but I do think it would have helped to have someone else's view on it. It took a bit for me to remember how to use nmap scans as it has been a little while since I have worked on them. I realized quickly that it wasn't too bad and it helped to keep a few sticky notes around me with what each type of scan did and what the IP addresses I was working with were. I also had to remember that my syntax was very important and that I need to triple check everything before I do it. Another thing that I learned is that the nmap official website is the best resource when working with nmap
 
 # Port Scanning 
 ## NMap Flags and Techniques
