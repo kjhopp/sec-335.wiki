@@ -1,4 +1,4 @@
-# Activity 2.1 - Host Discovery
+# Host Discovery
 * `ping [IP address] -c 1` -- sends only one packet on the ping
 * one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50 and should have an output of a list fo "up IP addresses" into a sweep.txt file: `nmap -sP 10.0.5.2-50 > sweeptxt`
 * ![image](https://user-images.githubusercontent.com/56058382/133714842-fda6f62a-6bd9-4a5b-ae48-e2399b0e49e1.png)
@@ -12,7 +12,7 @@
 * nmap -sn scan of the IP addresses 10.0.5.20-50 into a sweep.txt file:
 * ![image](https://user-images.githubusercontent.com/56058382/133716380-391f0001-e475-4f91-a825-8d30eb5f647d.png)
 
-# Lab 2.2 - Port Scanning 
+# Port Scanning 
 ## NMap Flags and Techniques
 * `nmap -p 3389 [IP address of target]` -- this is an nmap scan against the RDP port
 * `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just nmap port scan version detection
