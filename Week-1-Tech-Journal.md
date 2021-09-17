@@ -1,4 +1,4 @@
-# Week 1 Lab: Kali Linux
+# Kali Linux
 
 ## Chrome Remote Desktop
 * on the Kali machine add the remote desktop chrome extension to chrome
