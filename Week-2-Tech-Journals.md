@@ -20,10 +20,15 @@
 * Wireshark scan on wg0 that filters tcp port 80 
 * Start scan and execute the command: `bash -c "echo >/dev/tcp/10.0.5.20/80"`
 * Should get a result like this:
-* ![image](https://user-images.githubusercontent.com/56058382/133823460-0b8bf3fd-c6f4-4930-8c43-8c8df08acd56.png)
+* ![image](https://user-images.githubusercontent.com/56058382/133823838-f0f3ddc1-6c43-4e52-ab71-4370c5aa985b.png)
 
 ## Multi host and multi port
-* building off of the last examlpe 
+* Add onto the last example by creating a list of targets, list of popular tcp ports and recreate this script buyt add some enhancements like error checking, parameter and option checking and output enhancements:
+* ![image](https://user-images.githubusercontent.com/56058382/133823768-819345f6-48a1-4d8e-b051-128b03efbed5.png)
+* CONTINUE LATER
+* The target was the file /dev/tcp/thehostip/tcpport -- I found the /dev directory in Kali, but I was unable to find the tcp/thehostip/thetcpport. I found online that the /dev directory has entries for physical devices that may be present on the network or not be present on the network. I am assuming that this is just a temporary file created for a specific purpose. The /dev/tcp/thehostip/thetcpport will open a tcp connection to the specific host and specific port. 
+* 
+
 
 ## Reflection
 >  This lab was difficult for the second deliverable, but the rest were very simple and straightforward. The second deliverable consisted of creating a list of targets, list of popular TCP ports, and then adding enhancements like error checking, parameter, and option checking and output enhancements. It was difficult to find sources online that did not overcomplicate the process of error checking and handling and could not get it done initially but after a while we figured it out. I found that it was easier to go back to it and then move on and get the other deliverables done first so I could come back with a fresh mind to the problem. 
