@@ -8,7 +8,9 @@
 * ![image](https://user-images.githubusercontent.com/56058382/133715968-6011653b-30d3-47eb-9549-9f2bea688653.png)
 * Results from nmap -sn scan as a sudo user:
 * ![image](https://user-images.githubusercontent.com/56058382/133716144-7867c3b3-ada3-40f5-a056-49ce09fc2185.png)
-* 
+* NMap scans differ from when being an unprivileged user and a privileged user -- you will get more information in sudo
+* nmap -sn scan of the IP addresses 10.0.5.20-50 into a sweep.txt file:
+* ![image](https://user-images.githubusercontent.com/56058382/133716380-391f0001-e475-4f91-a825-8d30eb5f647d.png)
 
 # Lab 2.2 - Port Scanning 
 ## NMap Flags and Techniques
