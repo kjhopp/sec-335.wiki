@@ -1,13 +1,16 @@
 # Activity 2.1 - Host Discovery
-## Technical
 * `ping [IP address] -c 1` -- sends only one packet on the ping
 * one liner to ping ip's in the range of 10.0.5.2 - 10.0.5.50 and should have an output of a list fo "up IP addresses" into a sweep.txt file: `nmap -sP 10.0.5.2-50 > sweeptxt`
+* ![image](https://user-images.githubusercontent.com/56058382/133714842-fda6f62a-6bd9-4a5b-ae48-e2399b0e49e1.png)
+* `for i in {2..50}; do ping -c 1 10.0.5.$i | grep 'from'; done > sweep.txt`-- same thing with fping
+* I noticed that there was only one ICMP packet in the results of deliverable 5 than in the ping and fping tests. There also were no TCP packets in the fping and ping Wireshark results.
+* Results from nmap -sn scan as an unprivileged user:
+* ![image](https://user-images.githubusercontent.com/56058382/133715968-6011653b-30d3-47eb-9549-9f2bea688653.png)
+* Results from nmap -sn scan as a sudo user:
+* ![image](https://user-images.githubusercontent.com/56058382/133716144-7867c3b3-ada3-40f5-a056-49ce09fc2185.png)
 * 
 
-## Non-Technical
-
 # Lab 2.2 - Port Scanning 
-
 ## NMap Flags and Techniques
 * `nmap -p 3389 [IP address of target]` -- this is an nmap scan against the RDP port
 * `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just nmap port scan version detection
