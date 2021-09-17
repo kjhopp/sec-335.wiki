@@ -13,16 +13,16 @@
 * ![image](https://user-images.githubusercontent.com/56058382/133716380-391f0001-e475-4f91-a825-8d30eb5f647d.png)
 
 ## Reflection
-> This lab was a class activity, but since I was away from class that day I had to do this myself, which wasn't too bad, but I do think it would have helped to have someone else's view on it. It took a bit for me to remember how to use nmap scans as it has been a little while since I have worked on them. I realized quickly that it wasn't too bad and it helped to keep a few sticky notes around me with what each type of scan did and what the IP addresses I was working with were. I also had to remember that my syntax was very important and that I need to triple check everything before I do it. Another thing that I learned is that the nmap official website is the best resource when working with nmap
+> This lab was a class activity, but since I was away from class that day I had to do this myself, which wasn't too bad, but I do think it would have helped to have someone else's view on it. It took a bit for me to remember how to use NMap scans as it has been a little while since I have worked on them. I realized quickly that it wasn't too bad and it helped to keep a few sticky notes around me with what each type of scan did and what the IP addresses I was working with were. I also had to remember that my syntax was very important and that I need to triple check everything before I do it. Another thing that I learned is that the NMap official website is the best resource when working with NMap.
 
 # Port Scanning 1
 
-#Reflection
->  This lab was difficult for the second deliverable, but the rest were very simple and straighforward. The second deliverable consisted of creating a list of targets, list of popular tcp ports, adn then adding enhance
+# Reflection
+>  This lab was difficult for the second deliverable, but the rest were very simple and straightforward. The second deliverable consisted of creating a list of targets, list of popular TCP ports, and then adding enhancements like error checking, parameter, and option checking and output enhancements. It was difficult to find sources online that did not overcomplicate the process of error checking and handling and could not get it done initially but after a while we figured it out. I found that it was easier to go back to it and then move on and get the other deliverables done first so I could come back with a fresh mind to the problem. 
 
 # Port Scanning 2 
 ## NMap Flags and Techniques
-* `nmap -p 3389 [IP address of target]` -- this is an nmap scan against the RDP port
+* `nmap -p 3389 [IP address of target]` -- this is an NMap scan against the RDP port
 * `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just NMap port scan version detection
 * `nmap -A 3389 [IP address of target]` -- more info on the host and expose service
 * `nmap -p 1-6000 [IP address of target]` -- scan a range of ports
