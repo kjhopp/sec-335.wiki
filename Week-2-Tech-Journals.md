@@ -10,7 +10,8 @@
 * `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just nmap port scan version detection
 * `nmap -A 3389 [IP address of target]` -- more info on the host and expose service
 * `nmap -p 1-6000 [IP address of target]` -- scan a range of ports
-
+* `nmap 10.0.17.111 -p 135,139,445,3389,5040,5357 -sV` -- version scan against specific ports
+* `nmap 10.0.17.111 -p 135,139,445,3389,5040,5357 -A` -- OS Detection, Version Detection, Script Scanning and traceroute to your target
 
 ## How to set up RDP via Powershell
 * `Enter-PSSession -ComputerName server.domain.local -Credential domainadministrator`-- to connect to the server remotely
