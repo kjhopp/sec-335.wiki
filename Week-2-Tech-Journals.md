@@ -12,15 +12,18 @@
 * nmap -sn scan of the IP addresses 10.0.5.20-50 into a sweep.txt file:
 * ![image](https://user-images.githubusercontent.com/56058382/133716380-391f0001-e475-4f91-a825-8d30eb5f647d.png)
 
-## Reflections
+## Reflection
 > This lab was a class activity, but since I was away from class that day I had to do this myself, which wasn't too bad, but I do think it would have helped to have someone else's view on it. It took a bit for me to remember how to use nmap scans as it has been a little while since I have worked on them. I realized quickly that it wasn't too bad and it helped to keep a few sticky notes around me with what each type of scan did and what the IP addresses I was working with were. I also had to remember that my syntax was very important and that I need to triple check everything before I do it. Another thing that I learned is that the nmap official website is the best resource when working with nmap
 
 # Port Scanning 1
 
+#Reflection
+>  This lab was difficult for the second deliverable, but the rest were very simple and straighforward. The second deliverable consisted of creating a list of targets, list of popular tcp ports, adn then adding enhance
+
 # Port Scanning 2 
 ## NMap Flags and Techniques
 * `nmap -p 3389 [IP address of target]` -- this is an nmap scan against the RDP port
-* `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just nmap port scan version detection
+* `nmap -sV 3389 [IP address of target]` -- gives a more detailed report than just NMap port scan version detection
 * `nmap -A 3389 [IP address of target]` -- more info on the host and expose service
 * `nmap -p 1-6000 [IP address of target]` -- scan a range of ports
 * `nmap 10.0.17.111 -p 135,139,445,3389,5040,5357 -sV` -- version scan against specific ports
@@ -36,7 +39,7 @@
 * `sudo apt update`
 * `sudo apt install -t stretch-backports remmina remmina-plugin-rdp remmina-plugin-secret remmina-plugin-spice`
 
-## Reflections
+## Reflection
 > One of the struggles that I had doing this lab was getting the syntax of the nmap especially with the flags and where they fall in each command, but that was a simple learn with some google search and some look back at my old notes from freshman year. I also had to remind myself how to set up RDP via Powershell on the Windows 10 machine and I ran into a problem where it wasn't working. I found out that I had not allowed for RDP connection through the Windows Firewall which is important to RDP connection. I thought this lab was a good refresher on my past NMap knowledge and reminded me of some small nuisances that I will need to remember throughout the rest of the course. 
 
 
