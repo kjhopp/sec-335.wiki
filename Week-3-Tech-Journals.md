@@ -9,3 +9,4 @@
 * [https://nmap.org/book/output-formats-grepable-output.html](https://nmap.org/book/output-formats-grepable-output.html)
 * [https://nmap.org/book/man-port-specification.html](https://nmap.org/book/man-port-specification.html)
 * [https://unix.stackexchange.com/questions/252517/can-nmap-display-only-hosts-with-specific-ports-open](https://unix.stackexchange.com/questions/252517/can-nmap-display-only-hosts-with-specific-ports-open)
+* [https://unix.stackexchange.com/questions/252517/can-nmap-display-only-hosts-with-specific-ports-open](https://unix.stackexchange.com/questions/252517/can-nmap-display-only-hosts-with-specific-ports-open)
