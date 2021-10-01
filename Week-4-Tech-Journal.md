@@ -29,11 +29,15 @@
   * Bash script and CGI
   * ShellShock Exploit
 
-###Testing the Vulnerability
+### Testing the Vulnerability
 * Target's running kernel version:
 * ![image](https://user-images.githubusercontent.com/56058382/135560862-5d432b75-5b84-47e2-9dc4-a018c1bfb771.png)
 * ![image](https://user-images.githubusercontent.com/56058382/135560884-f3fd879f-9166-47ae-83c6-8430b9956183.png)
-* Curl that shows the contents of /etc/passwd, code behind the status CGI, results of running ifconfig:
-
+* NMap that shows the contents of /etc/passwd:
+* ![image](https://user-images.githubusercontent.com/56058382/135561579-34d3c061-af09-4c0c-8b59-9c7512d006e6.png)
+* Curl that shows code behind the status CGI:
+* ![image](https://user-images.githubusercontent.com/56058382/135561642-1e074818-a5b5-460f-8338-002e16168c27.png)
+* Curl that shows the results of running ifconfig:
+* ![image](https://user-images.githubusercontent.com/56058382/135561684-253ba4a6-995b-4493-ad4d-9b5becf60758.png)
 
 ## Reflection on Class Lab
