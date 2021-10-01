@@ -11,7 +11,13 @@
 * ![image](https://user-images.githubusercontent.com/56058382/134705438-3316035b-35bd-437f-af79-277c8bd1d3cd.png)
 * Apache 2.2.15
 * OpenSSH 5.3
+* Operating System: CentOS 6 
+* Release: 03/06/2010 
+* How it was found: vault.centos.org - /os /x86_64 /packages
+* ![image](https://user-images.githubusercontent.com/56058382/135555410-122ee42f-3c1f-4c8d-bd18-1142413ebbc2.png)
 
+## Dealing with Targets and Scans
+* Install nmaptocsv using: `sudo apt install python3-pip` `sudo pip install nmaptocsv`
 
 
 ## Reflection on Class Lab
