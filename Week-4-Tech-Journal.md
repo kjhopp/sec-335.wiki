@@ -40,7 +40,11 @@
 * Curl that shows the results of running ifconfig:
 * ![image](https://user-images.githubusercontent.com/56058382/135561684-253ba4a6-995b-4493-ad4d-9b5becf60758.png)
 
-## Building a password list
+### Building a password list
 * Perform a case insensitive search for the search term on the contents of the file /usr/share/wordlists/rockyou.txt.gz
+* ![image](https://user-images.githubusercontent.com/56058382/135562288-23eef423-ec36-4ce5-88af-d95f483a25e3.png)
+
+### Brute Force
+* 
 
 ## Reflection on Class Lab
