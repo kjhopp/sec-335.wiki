@@ -10,7 +10,7 @@
 * Target: 10.0.5.23 cupcake.shire.local
 * Run a basic nmap scan to see what ports are open -- ports 22 and 80 are
 * Version Detection Scan:
-* ![image](https://user-images.githubusercontent.com/56058382/134705169-b8ac3225-f5d1-4389-a0dc-7bbc06102f33.png)'
+* ![image](https://user-images.githubusercontent.com/56058382/134705169-b8ac3225-f5d1-4389-a0dc-7bbc06102f33.png)' 
 * ![image](https://user-images.githubusercontent.com/56058382/134705438-3316035b-35bd-437f-af79-277c8bd1d3cd.png)
 * Apache 2.2.15
 * OpenSSH 5.3
@@ -41,6 +41,6 @@
 * ![image](https://user-images.githubusercontent.com/56058382/135561684-253ba4a6-995b-4493-ad4d-9b5becf60758.png)
 
 ## Building a password list
-* Perform a case insensitive search fo the search term on the contents of the file /usr/share/wordlists/rockyou.txt.gz
+* Perform a case insensitive search for the search term on the contents of the file /usr/share/wordlists/rockyou.txt.gz
 
 ## Reflection on Class Lab
