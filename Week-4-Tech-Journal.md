@@ -4,9 +4,9 @@
 * The target is running a webserver that has a running status
 
 ## Active Recon
-* target: 10.0.5.23 cupcake.shire.local
-* run a basic nmap scan to see what ports are open -- ports 22 and 80 are
-* version detection scan:
+* Target: 10.0.5.23 cupcake.shire.local
+* Run a basic nmap scan to see what ports are open -- ports 22 and 80 are
+* Version Detection Scan:
 * ![image](https://user-images.githubusercontent.com/56058382/134705169-b8ac3225-f5d1-4389-a0dc-7bbc06102f33.png)'
 * ![image](https://user-images.githubusercontent.com/56058382/134705438-3316035b-35bd-437f-af79-277c8bd1d3cd.png)
 * Apache 2.2.15
