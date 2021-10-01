@@ -1,5 +1,8 @@
 ## Exploiting Cupcake
 
+## About the Lab
+> In this class lab we walked through with our professor, 
+
 ### Passive Recon
 * The target is running a webserver that has a running status
 
@@ -22,10 +25,15 @@
 
 ### Vulnerability Detection
 * Remote vulnerabilities found:
-* Visited 10.0.5.23, Bash script and CGI, ShellShock Exploit
-* \
+  * Visited 10.0.5.23
+  * Bash script and CGI
+  * ShellShock Exploit
 
 ###Testing the Vulnerability
+* Target's running kernel version:
+* ![image](https://user-images.githubusercontent.com/56058382/135560862-5d432b75-5b84-47e2-9dc4-a018c1bfb771.png)
+* ![image](https://user-images.githubusercontent.com/56058382/135560884-f3fd879f-9166-47ae-83c6-8430b9956183.png)
+* Curl that shows the contents of /etc/passwd, code behind the status CGI, results of running ifconfig:
 
 
 ## Reflection on Class Lab
