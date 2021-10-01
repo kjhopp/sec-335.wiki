@@ -47,4 +47,7 @@
 ### Brute Force
 * 
 
+### Root Compromise
+
 ## Reflection on Class Lab
+> 
