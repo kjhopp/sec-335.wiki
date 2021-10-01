@@ -1,10 +1,10 @@
 ## Exploiting Cupcake
 
 ## About the Lab
-> In this class lab we walked through with our professor, 
+> In this class lab we walked through with our professor how to exploit and gain root access on cupcake.shire.local
 
 ### Passive Recon
-* The target is running a webserver that has a running status
+* The target is running a web server that has a running status
 
 ### Active Recon
 * Target: 10.0.5.23 cupcake.shire.local
