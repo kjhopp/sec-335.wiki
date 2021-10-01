@@ -1,7 +1,7 @@
 ## Exploiting Cupcake
 
 ## About the Lab
-> In this class lab we walked through with our professor how to exploit and gain root access on cupcake.shire.local
+> In this class lab we walked through with our professor how to exploit and gain root access on cupcake.shire.local.
 
 ### Passive Recon
 * The target is running a web server that has a running status
@@ -39,5 +39,8 @@
 * ![image](https://user-images.githubusercontent.com/56058382/135561642-1e074818-a5b5-460f-8338-002e16168c27.png)
 * Curl that shows the results of running ifconfig:
 * ![image](https://user-images.githubusercontent.com/56058382/135561684-253ba4a6-995b-4493-ad4d-9b5becf60758.png)
+
+## Building a password list
+* Perform a case insensitive search fo the search term on the contents of the file /usr/share/wordlists/rockyou.txt.gz
 
 ## Reflection on Class Lab
