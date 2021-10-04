@@ -49,4 +49,4 @@
 ### Root Compromise
 
 ## Reflection on Class Lab
-> This lab was in class and it was very helpful to walk through this all together and get to learn through doing instead of just listening to a lecute. It was a great way to introduce Active Recon and was very helpful in the next lab in week 5. 
+> This lab was in class and it was very helpful to walk through this all together and get to learn through doing instead of just listening to a lecture. It was a great way to introduce Active Recon and was very helpful in the next lab in week 5. 
