@@ -25,7 +25,5 @@
 * ![image](https://user-images.githubusercontent.com/56058382/135949024-461ad471-7ae8-41cf-b44a-3b95111e8504.png)
 * ![image](https://user-images.githubusercontent.com/56058382/135949055-c2c1f84a-3fa6-4692-9990-8c4f0a68dccb.png)
 
-
-
-
-
+# Reflection
+I mainly use a password generator online to have my passwords not guessable and make sure that none of my passwords are duplicated and have them stored on my iPhone password manager if I ever need to access them. After looking on lists like rockyou, none of my passwords are on there since I do not use words or leet speak. I do think that I should keep updating and changing my password every six months or so which I do not do now. 
