@@ -42,5 +42,5 @@
 > When you make a directory as /week6 it makes it owned by root / is the root directory and when you make a directory as week6/ it is in the user's directory
 
 # Reflection
-> What do you think about password generators and managers now? After this lab, I think that password generators and managers are essential to keeping your accounts safe as common passwords are easy to guess. 
+> **What do you think about password generators and managers now?** After this lab, I think that password generators and managers are essential to keeping your accounts safe as common passwords are easy to guess. Once seeing how easy it is to scan an exploited system's accounts against the most popular passwords as shown by this lab. 
 
