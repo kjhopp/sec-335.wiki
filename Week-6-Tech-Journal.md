@@ -21,14 +21,18 @@
 * The blue square on the right is the hashed salt and password
 
 ## Jack the Ripper
+* The following files are what we will use to unshadow a utility to create a file that can be used by JtR
+* ![image](https://user-images.githubusercontent.com/56058382/137428589-3407e294-8558-4050-8404-d8b9f23bc01c.png)
 * Unshadow utility to create a file that is usable by JtR and crack the unshadowed file hashes by using JtR
 * ![image](https://user-images.githubusercontent.com/56058382/137428403-877fabad-6c22-4833-b89c-562b7bc405bb.png)
 * ![image](https://user-images.githubusercontent.com/56058382/137428431-fdc422da-8c9e-4f46-9420-b53969090e4b.png)
 
 ## Reverse Engineer the 
 
-# Troubleshooting
-> 
+# Troubleshooting and Tips
+> When you make a directory as /week6 it makes it owned by root / is the root directory and when you make a directory as week6/ it is in the user's directory
+> Make sure to unzip the rockyou.txt file -- `gzip -d file.gz`
+
 
 # Reflection
 > What do you think about password generators and managers now? After this lab, I think that password generators and managers are essential to keeping your accounts safe as common passwords are easy to guess. 
