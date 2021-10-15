@@ -27,12 +27,19 @@
 * ![image](https://user-images.githubusercontent.com/56058382/137428403-877fabad-6c22-4833-b89c-562b7bc405bb.png)
 * ![image](https://user-images.githubusercontent.com/56058382/137428431-fdc422da-8c9e-4f46-9420-b53969090e4b.png)
 
-## Reverse Engineer the 
+## Reverse Engineer the Shadow File Using Python
+* I used Donna's shadow entry:
+* ![image](https://user-images.githubusercontent.com/56058382/137428917-f3582f4c-271e-42d7-a824-b3162ef335dd.png)
+
+## Hashcat to Crack Hashes
+* `hashcat -m 1800 -a 0 -o cracked.txt 3usershadow.txt /usr/share/wordlists/rockyou.txt`
+* Make sure to unzip the rockyou.txt file -- `gzip -d file.gz`
+* The cracked hashes show up in the cracked.txt file 
+* -m is the method that is producing the hash
+* ![image](https://user-images.githubusercontent.com/56058382/137429342-30267bfc-075e-4794-af32-6a95ee614967.png)
 
 # Troubleshooting and Tips
 > When you make a directory as /week6 it makes it owned by root / is the root directory and when you make a directory as week6/ it is in the user's directory
-> Make sure to unzip the rockyou.txt file -- `gzip -d file.gz`
-
 
 # Reflection
 > What do you think about password generators and managers now? After this lab, I think that password generators and managers are essential to keeping your accounts safe as common passwords are easy to guess. 
