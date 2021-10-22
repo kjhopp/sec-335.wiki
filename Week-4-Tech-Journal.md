@@ -44,9 +44,5 @@
 * Perform a case insensitive search for the search term on the contents of the file /usr/share/wordlists/rockyou.txt.gz
 * ![image](https://user-images.githubusercontent.com/56058382/135562288-23eef423-ec36-4ce5-88af-d95f483a25e3.png)
 
-### Brute Force
-
-### Root Compromise
-
 ## Reflection on Class Lab
 > This lab was in class and it was very helpful to walk through this all together and get to learn through doing instead of just listening to a lecture. It was a great way to introduce Active Recon and was very helpful in the next lab in week 5. 
