@@ -11,6 +11,10 @@
 * **ssh**: version OpenSSH 7.4 (2016)
 * **http**: version Apache httpd 2.4.6 (2013)
 
+## Remote Code Execution
+* create files on the remote host on pippin.shire.local
+
+
 # Assignment 7 
 
 # Floating Lab - Penetration Testing
