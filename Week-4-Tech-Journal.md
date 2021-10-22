@@ -21,7 +21,7 @@
 
 ### Dealing with Targets and Scans
 * Install nmaptocsv using: `sudo apt install python3-pip` `sudo pip install nmaptocsv`
-* Organize scans into a google sheet -- FINISH
+* Organize scans into a google sheet
 
 ### Vulnerability Detection
 * Remote vulnerabilities found:
