@@ -72,6 +72,9 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139471032-36e07501-ded5-4737-a0ca-7ba4d49992aa.png)
 
 ## Reflection
-> In this lab there was a lot of guessing and testing out different syntax and looking within different directories. The main issues I ran into was first learning how to remotely execute code as it was a lot different than I am used to with regular command line. I also have to be careful about my syntax because that was the main reason a lot of my commands did not work. 
+> In this lab there was a lot of guessing and testing out different syntax and looking within different directories. The main issues I ran into was first learning how to remotely execute code as it was a lot different than I am used to with regular command line. I also have to be careful about my syntax because that was the main reason a lot of my commands did not work.
+
+## Video Demonstration
+ 
 
 # Floating Lab - Penetration Testing
