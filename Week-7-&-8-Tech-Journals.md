@@ -48,7 +48,16 @@
 * Through this file I found the hostname of one of the users on the pippin.local.shire network: **peregrin.took**
 
 ## Loot
+* Leveraging a misconfigured service there is some sensitive data within the MariaDB Service
+* First find the /var/www/html/LocalSettings.php using a curl command and pipe into a new file on the Kali local machine:
+> ![image](https://user-images.githubusercontent.com/56058382/139469878-5eee11df-e43e-4906-b76a-fb4378bc5e5e.png)
+* The contents of that piped file should look like this:
+> ![image](https://user-images.githubusercontent.com/56058382/139470040-c737a56d-a8eb-478b-821f-da156bbc8731.png)
+* In this file I found the root password which is: **pippintook** which I can use to gain root access on the pippin.shire.local and it also works for the peregrin.took user
+* Now you can get into pippin as an authorized user:
+> ![image](https://user-images.githubusercontent.com/56058382/139470253-6a780835-30e0-4871-853d-61c8a877c496.png)
 
+## Elevation
 
 ## Reflection
  
