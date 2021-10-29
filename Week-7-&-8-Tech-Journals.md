@@ -58,8 +58,20 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139470253-6a780835-30e0-4871-853d-61c8a877c496.png)
 
 ## Elevation
+* Now under the MariaDB service using mysql, you can access different tables and databases within MariaDB
+* In the MediaWiki_DB table you can fine the hashed password of the admin:
+> ![image](https://user-images.githubusercontent.com/56058382/139470572-b3117d52-7063-4d2d-8336-1feb5272f4b5.png)
+* Then through sources I found that you need to condense down this hashed Admin Password and then you are left with this password:
+> ![image](https://user-images.githubusercontent.com/56058382/139470679-1adbec16-9791-413b-9287-d097fe6fddbb.png)
+* Now you can use hashcat with this admin password to hashcrack the password
+* I used the following hashcat command on the Kali machine to try to crack the password:
+> ![image](https://user-images.githubusercontent.com/56058382/139470864-7e2669e0-ec2f-40a0-bd0d-f591068bfad9.png)
+* Once the password was cracked after about 40 minutes these were my results:
+> ![image](https://user-images.githubusercontent.com/56058382/139470935-07a6857c-6c52-4e54-be93-b93be360ad4e.png)
+* Now I can access root and access the root flag:
+> ![image](https://user-images.githubusercontent.com/56058382/139471032-36e07501-ded5-4737-a0ca-7ba4d49992aa.png)
 
 ## Reflection
- 
+> In this lab there was a lot of guessing and testing out different syntax and looking within different directories. The main issues I ran into was first learning how to remotely execute code as it was a lot different than I am used to with regular command line. I also have to be careful about my syntax because that was the main reason a lot of my commands did not work. 
 
 # Floating Lab - Penetration Testing
