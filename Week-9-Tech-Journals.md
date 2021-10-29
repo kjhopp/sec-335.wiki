@@ -16,7 +16,16 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139458736-c381b526-7855-4225-ad15-61bccb849220.png)
 
 ### Look into Weevely
- 
+> ![image](https://user-images.githubusercontent.com/56058382/139459013-2fe123ce-361e-41fe-9681-e7d6c21f0c47.png)
+* Take that weevle.php file and upload it via ftp to pippin
+> ![image](https://user-images.githubusercontent.com/56058382/139459124-4a91da32-fef1-47dc-96cd-fa865eb852da.png)
+* Connect to the server on Kali
+> ![image](https://user-images.githubusercontent.com/56058382/139459355-fd76483d-5dff-4ec3-990c-1fc28a00eabe.png)
+* Now you should have access to pippin
+* Should have access to /etc/passwd:
+> ![image](https://user-images.githubusercontent.com/56058382/139459450-9cb0060a-5449-47bf-a6c0-d8cb68669195.png)
+* TCP Stream looks like this:
+> ![image](https://user-images.githubusercontent.com/56058382/139459536-efc71440-60d9-4f0f-b9fd-501f41f4360e.png)
 
 
 ## Reflection
