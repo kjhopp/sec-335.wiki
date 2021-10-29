@@ -2,6 +2,7 @@
 ## Active Recon and Service Enumeration
 ### Finding Address of the Domain
 > ![image](https://user-images.githubusercontent.com/56058382/138491579-b0ff4fe2-189c-4d9c-81fa-e280e73c2ede.png)
+
 ### Open Ports, Services and Version
 > ![image](https://user-images.githubusercontent.com/56058382/138491797-a3449af0-ddac-45ea-8d44-1fe558d2e59d.png)
 > ![image](https://user-images.githubusercontent.com/56058382/138491851-380752bd-7d87-48e6-b47c-8f372e266482.png)
@@ -17,6 +18,7 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139466096-fbcc5bdc-8141-4f3c-b250-84276a2c5b1e.png)
 
 ## Remote Code Execution
+### Test File
 * Create files on the remote host on pippin.shire.local (one of the services was configured poorly)
 * Upload a test file:
 * List of scripts on NMap
@@ -33,8 +35,20 @@
 * The following should be seen:
 > ![image](https://user-images.githubusercontent.com/56058382/139468056-1e5e4e38-34e3-4412-86c9-6ec0eb0d0336.png)
 
+## Output of /etc/passwd contents
+* Found it is a php server because it is on index.php
+* Now I can upload code to the webroot it is going to execute
+* Rename the simple-backdoor.php file to ollie.php (or any other name)
+> ![image](https://user-images.githubusercontent.com/56058382/139468516-dd504287-7058-4026-b853-d41b560355b6.png)
+* Contents of the ollie.php file should look like this:
+> ![image](https://user-images.githubusercontent.com/56058382/139468597-1a3decd6-9a76-4d51-9e05-230e2f6d23c9.png)
+* Through FTP, upload the ollie.php file in the /upload directory with the `put ollie.php` command
+* Then on the webshell if you use the following URL, you can see the contents of /etc/passwd by using `cat /etc/passwd`
+> ![image](https://user-images.githubusercontent.com/56058382/139468874-0f0966a5-d86a-43f4-babe-7d1cb88722ac.png)
+* Through this file I found the hostname of one of the users on the pippin.local.shire network: **peregrin.took**
 
-##
+## Loot
+
 
 ## Reflection
  
