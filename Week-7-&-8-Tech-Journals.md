@@ -31,8 +31,6 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139468056-1e5e4e38-34e3-4412-86c9-6ec0eb0d0336.png)
 
 ## Output of /etc/passwd contents
-* Found it is a php server because it is on index.php
-* Now I can upload code to the webroot it is going to execute
 * Rename the simple-backdoor.php file to ollie.php (or any other name)
 > ![image](https://user-images.githubusercontent.com/56058382/139468516-dd504287-7058-4026-b853-d41b560355b6.png)
 * Contents of the ollie.php file should look like this:
