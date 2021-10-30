@@ -41,7 +41,6 @@
 * Through this file I found the hostname of one of the users on the pippin.local.shire network: **peregrin.took**
 
 ## Loot
-* Leveraging a misconfigured service there is some sensitive data within the MariaDB Service
 * First find the /var/www/html/LocalSettings.php using a curl command and pipe into a new file on the Kali local machine:
 > ![image](https://user-images.githubusercontent.com/56058382/139469878-5eee11df-e43e-4906-b76a-fb4378bc5e5e.png)
 * The contents of that piped file should look like this:
