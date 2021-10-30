@@ -20,12 +20,7 @@
 ## Remote Code Execution
 ### Test File
 * Create files on the remote host on pippin.shire.local (one of the services was configured poorly)
-* Upload a test file:
-* List of scripts on NMap
-> ![image](https://user-images.githubusercontent.com/56058382/139466436-821db927-8eb2-4712-bfbc-b84f4434a516.png)
-* NMap command that allows for ftp connection on port 21
-> ![image](https://user-images.githubusercontent.com/56058382/139466515-fa0469ad-017b-4223-b9db-8aa7aea8606b.png)
-> ![image](https://user-images.githubusercontent.com/56058382/139467055-d26efc0e-2d9f-4bc2-99be-914ea1dc5fe6.png)
+* Upload a test file onto pippin
 * FTP connection on 10.0.5.25 (pippin)
 > ![image](https://user-images.githubusercontent.com/56058382/139467162-09a58205-f9f8-4fa3-9508-3369b8655647.png)
 * Transfer the LocalSettings.php file to Kali machine:
