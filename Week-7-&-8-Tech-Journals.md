@@ -64,11 +64,12 @@
 > ![image](https://user-images.githubusercontent.com/56058382/139471032-36e07501-ded5-4737-a0ca-7ba4d49992aa.png)
 
 ## Reflection
-> In this lab there was a lot of guessing and testing out different syntax and looking within different directories. The main issues I ran into was first learning how to remotely execute code as it was a lot different than I am used to with regular command line. I also have to be careful about my syntax because that was the main reason a lot of my commands did not work. Another mistake I had was I kept forgetting to view my files via webshell in the /upload directory
-> Pippin's Sysadmin made many mistakes in configuring and setting up the pippin machines. First thing I found was that they were using a very dated version of FTP and the vsftpd version came out back in 2012. Then with the FTP as well you can log in with anonymous and no password which overall is not a great security practice. They also did not setup the MariaDB service very well as it 
-^^^^^TALK ABOUT HOW THE MISTAKES MADE BY PIPPIN'S SYSADMIN^^^^^^
+> In this lab there was a lot of guessing and testing out different syntax and looking within different directories. The main issue I ran into was first learning how to remotely execute code as it was a lot different than I am used to with regular command line. I also have to be careful about my syntax because that was the main reason a lot of my commands did not work. Another mistake I had was I kept forgetting to view my files via webshell in the /upload directory
+> Pippin's Sysadmin made many mistakes in configuring and setting up the pippin machines. The first thing I found was that they were using a very dated version of FTP and the vsftpd version came out back in 2012. Then with the FTP as well you can log in with anonymous and no password which overall is not a great security practice. They also did not set up the MariaDB service very well as that was easy to get into as well once we had access. It probably isn't a good idea to have as much access via FTP and maybe don't allow people to upload files via the service. Another good practice that they did not implement was that you should not be able to ssh via the root user, but you were able to do that on 10.0.5.25. 
 
 ## Video Demonstration
- 
+* [https://drive.google.com/file/d/19L0O0vmDZ0ALqafkTOu_GHMFuCaqNJyI/view?usp=sharing](https://drive.google.com/file/d/19L0O0vmDZ0ALqafkTOu_GHMFuCaqNJyI/view?usp=sharing) 
+* [https://drive.google.com/file/d/11qkmS8Fcz01Xy-TK7bRDolBS7bYVljLg/view?usp=sharing](https://drive.google.com/file/d/11qkmS8Fcz01Xy-TK7bRDolBS7bYVljLg/view?usp=sharing)
+* [https://drive.google.com/file/d/19RPpiwsVAsysCdNSQ7sEaHnuRgbYT9-n/view?usp=sharing](https://drive.google.com/file/d/19RPpiwsVAsysCdNSQ7sEaHnuRgbYT9-n/view?usp=sharing)
 
 # Floating Lab - Penetration Testing
