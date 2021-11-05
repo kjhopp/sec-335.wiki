@@ -1,6 +1,6 @@
-Welcome to the GitHub for SEC-335 Ethical Hacking and Penetration Testing 2021!
+# Welcome to the GitHub for SEC-335 Ethical Hacking and Penetration Testing 2021!
 
-Tech Journals for SEC-335 Ethical Hacking and Penetration Testing 2021:
+## Tech Journals for SEC-335 Ethical Hacking and Penetration Testing 2021:
 ### [Week 1](https://github.com/kjhopp/sec-335/wiki/Week-1-Tech-Journal)
 ###  [Week 2](https://github.com/kjhopp/sec-335/wiki/Week-2-Tech-Journals)
 ###  [Week 3](https://github.com/kjhopp/sec-335/wiki/Week-3-Tech-Journals)
