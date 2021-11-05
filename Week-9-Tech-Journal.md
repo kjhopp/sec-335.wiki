@@ -9,4 +9,4 @@
 ### How might the vulnerabilities be mitigated by the systems administrator and developer?
 
 ## Reflection
-What gave you trouble with this Target?  What did you need assistance with?
+### What gave you trouble with this Target?  What did you need assistance with?
