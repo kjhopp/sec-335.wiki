@@ -50,3 +50,19 @@
 > ![image](https://user-images.githubusercontent.com/56058382/140445644-dd9fefd2-f014-4094-ba0e-ee37b2f4a5fd.png)
 * Leveragie an uploaded webshell on pippen and run a command to connect back to the listener:
 > ![image](https://user-images.githubusercontent.com/56058382/140445861-905c659c-4fce-41f4-a974-0f919d469594.png)
+
+## Windows Powershell Reverse Shell
+* Use the following powershell code and change the ATTACKERIP and ATTACKERPORT to the eth0 IP for Kali and the port 4449 assignment to the netcat listener
+> ![image](https://user-images.githubusercontent.com/56058382/140446176-008181d1-4794-487e-96b9-09e4367890a6.png)
+* With Windows Defender enabled you will get this output:
+> ![image](https://user-images.githubusercontent.com/56058382/140446237-d96e60a2-74c5-4b92-a249-017b8a57782e.png)
+* Access the windows system on the sec335-wan (the one we set up earlier in the year)
+* Turn off Windows Defender through the Windows Security and the output of the command should look like this (make sure to have netcat running)
+> ![image](https://user-images.githubusercontent.com/56058382/140446910-4ffd7e27-c325-4e1d-9872-6a5dc532fcb4.png)
+> ![image](https://user-images.githubusercontent.com/56058382/140447089-be48b24f-9192-4c37-a1c4-9946e6358e9d.png)
+* Here is an example of a python command for the pippin target:
+> ![image](https://user-images.githubusercontent.com/56058382/140447196-f80622b7-f6b0-4b92-af4a-30e4e4dc093f.png)
+
+## Reflection
+> In my bandit5.sh file in the second deliverable, 
+
