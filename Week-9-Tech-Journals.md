@@ -29,7 +29,24 @@
 
 
 ## Reflection
-> This lab was an interoduction to Weevely and went pretty well for the most part. The only issues I had was making sure I was in the /upload directory on the 10.0.5.25 machine, which is mainly be attributed to my lack of coffee and energy the morning in class when I completed this lab. It was a good refresher on the webshell lab that we did last week and learned some useful skills with Weevely which I found to be a lot easier to use than our last lab where we worked with just webshells. 
+> This lab was an introduction to Weevely and went pretty well for the most part. The only issue I had was making sure I was in the /upload directory on the 10.0.5.25 machine, which is mainly be attributed to my lack of coffee and energy the morning in class when I completed this lab. It was a good refresher on the web shell lab that we did last week and learned some useful skills with Weevely which I found to be a lot easier to use than our last lab where we worked with just web shells. 
 > Source: [https://medium.com/@azsecured/php-backdoor-with-weevely-post-exploitation-37e6788e9c14](https://medium.com/@azsecured/php-backdoor-with-weevely-post-exploitation-37e6788e9c14)
 
 # Reverse Shells
+> Reverse Shell happens when the target is convinced to connect to the attacker
+## Bash Reverse Shell on Linux
+* Use sec335-rocky(10.0.17.208) from the Kali machine using ssh (same as cyber.local credentials)
+* Replace DHCP address for the Kali VM eth0 address
+* Have nc listener on the 4449/tcp port on the Kali machine
+> ![image](https://user-images.githubusercontent.com/56058382/140444401-9d3eaa54-a04a-495b-a0a0-559d9662e7d4.png)
+
+## Traffic Analysis of Bash Reverse Shell
+* Run wireshark capture with a filter on the 4449/tcp
+* Then capture a command entered through the netcat session on kali
+> ![image](https://user-images.githubusercontent.com/56058382/140445307-1146f330-d030-47f5-929e-f41b0f1deaa0.png)
+* Contents of .sh file:
+> ![image](https://user-images.githubusercontent.com/56058382/140445388-43a962d8-8fab-4de1-baa0-bbfc6758ea74.png)
+* bandit.php file has the same contents as simple-backdoor.php:
+> ![image](https://user-images.githubusercontent.com/56058382/140445644-dd9fefd2-f014-4094-ba0e-ee37b2f4a5fd.png)
+* Leveragie an uploaded webshell on pippen and run a command to connect back to the listener:
+> ![image](https://user-images.githubusercontent.com/56058382/140445861-905c659c-4fce-41f4-a974-0f919d469594.png)
