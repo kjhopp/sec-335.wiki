@@ -64,5 +64,5 @@
 > ![image](https://user-images.githubusercontent.com/56058382/140447196-f80622b7-f6b0-4b92-af4a-30e4e4dc093f.png)
 
 ## Reflection
-> In my bandit5.sh file in the second deliverable, 
+> In my bandit5.sh file in the second deliverable, I accidentally had -0 in the file when it was supposed to be 0, which took me a while to realize and made the lab take a little bit longer than it should have. I also need to remind myself to put the netcat listener on, which I forgot to do a lot, maybe put a sticky note next time. Lastly, I need to pay attention to my syntax especially when working with the python script and making sure I put the right information in the right place. 
 
