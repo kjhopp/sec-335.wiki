@@ -29,7 +29,7 @@
 
 ## NMap
 
-##NMap Default Scan
+## NMap Default Scan
 * run wireshark on wg0
 * output of the sudo nmap 10.0.5.22:
 * ![image](https://user-images.githubusercontent.com/56058382/133824377-6eec0e7d-4c9b-4c6b-a6dc-899362533386.png)
