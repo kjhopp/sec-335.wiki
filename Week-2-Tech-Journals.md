@@ -25,7 +25,6 @@
 ## Multi host and multi port
 * Add onto the last example by creating a list of targets, list of popular tcp ports and recreate this script buyt add some enhancements like error checking, parameter and option checking and output enhancements:
 * ![image](https://user-images.githubusercontent.com/56058382/133823768-819345f6-48a1-4d8e-b051-128b03efbed5.png)
-* CONTINUE LATER
 * The target was the file /dev/tcp/thehostip/tcpport -- I found the /dev directory in Kali, but I was unable to find the tcp/thehostip/thetcpport. I found online that the /dev directory has entries for physical devices that may be present on the network or not be present on the network. I am assuming that this is just a temporary file created for a specific purpose. The /dev/tcp/thehostip/thetcpport will open a tcp connection to the specific host and specific port. 
 
 ## NMap
