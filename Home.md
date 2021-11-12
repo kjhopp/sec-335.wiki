@@ -9,3 +9,4 @@
 ###  [Week 6](https://github.com/kjhopp/sec-335/wiki/Week-6-Tech-Journal)
 ###  [Week 7](https://github.com/kjhopp/sec-335/wiki/Week-7-Tech-Journals)
 ###  [Week 8](https://github.com/kjhopp/sec-335/wiki/Week-8-Tech-Journals)
+### [Week 9](https://github.com/kjhopp/sec-335/wiki/Week-9-Tech-Journal)
