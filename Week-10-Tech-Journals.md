@@ -45,7 +45,18 @@ int main(int argc, char *argv[])
 * Then the output of the following commands should look like this:
 * ![image](https://user-images.githubusercontent.com/56058382/141502956-00808218-6ea4-45c7-9ac9-8e1fd2d9f9ad.png)
 * The `sudo chmod u+s effective user` command should add a suid bit to the program
-* Now when you search suid programs on the machine you will findthat effectiveuser is a program under there:
+* Now when you search suid programs on the machine you will find that effective user is a program under there:
 * ![image](https://user-images.githubusercontent.com/56058382/141503969-2d5428f1-cdee-43c2-aa31-c6e7e701dd49.png)
+## Hidden SUID Program on Rocky
+* There is a suid program hidden on rocky which I was able to find with the `find / -perm /4000 2>/dev/null` command:
+* ![image](https://user-images.githubusercontent.com/56058382/142332234-ddca96e5-48bb-4a23-b359-c591e5d6e5db.png)
+* The SUID program was `/usr/bin/sec335suidprogram`
+## World Writable Linux Files
+* Create own world-writable file called `/etc/test.txt`
+* Use `sudo chmod o+w /etc/test.txt` command to make it world-writable
+* ![image](https://user-images.githubusercontent.com/56058382/142332502-a72b2d74-fe7b-458e-9577-b332d3d44389.png)
+* There is a world-writable file hidden on rocky -- how to find it:
+* Use the `find / -perm -o+w -type f 2>/dev/null`
+* The file is called `/usr/share/sounds/obvious.conf`
 
 # Lab 10.2 - Exploiting Nan-Curunir
