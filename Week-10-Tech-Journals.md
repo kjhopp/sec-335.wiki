@@ -60,3 +60,15 @@ int main(int argc, char *argv[])
 * The file is called `/usr/share/sounds/obvious.conf`
 
 # Lab 10.2 - Exploiting Nan-Curunir
+## Target IP Address
+![image](https://user-images.githubusercontent.com/56058382/142351652-35c1a634-c21f-432e-a26e-e9a9756053b4.png)
+![image](https://user-images.githubusercontent.com/56058382/142351731-da6cd745-ca14-4a54-a3ff-8742d727fe99.png)
+## Open Ports
+![image](https://user-images.githubusercontent.com/56058382/142352075-9c502efb-45f6-44d6-a5aa-026c0fe62821.png)
+## Discovered Vulnerabilities
+
+## How you achieved a foothold
+## How you achieved root/Administrative level compromise
+## User Flag
+## Root Flag
+## How might the vulnerabilities be mitigated by the system administrator?
