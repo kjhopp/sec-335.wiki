@@ -72,3 +72,5 @@ int main(int argc, char *argv[])
 ## User Flag
 ## Root Flag
 ## How might the vulnerabilities be mitigated by the system administrator?
+## Reflection
+
