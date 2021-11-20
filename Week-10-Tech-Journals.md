@@ -63,4 +63,4 @@ int main(int argc, char *argv[])
 ## Penetration Testing Report
 > [Report](https://docs.google.com/document/d/1OQn0I9ROusxQi1GvBEgLoXMIUAeTZKCdBLWJMY7-CQo/edit?usp=sharing)
 ## Reflection
-
+> This exploit was a little difficult at first when I could not get rsmangler and hydra to guess the password, but then after looking at the hint I was able to get the password and guess the username. Another issue that took up a lot of time was figuring out the syntax once I had the Remote Code Execution. Adding the user was easy to the /etc/passwd directory, but it took me a while to create a password for the user to gain root access. 
