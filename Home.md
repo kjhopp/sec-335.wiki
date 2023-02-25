@@ -13,3 +13,4 @@
 ### [Week 10](https://github.com/kjhopp/sec-335/wiki/Week-10-Tech-Journals)
 ### [Week 11](https://github.com/kjhopp/sec-335/wiki/Week-11-Tech-Journal)
 ### [Week 12](https://github.com/kjhopp/sec-335/wiki/Week-12-Tech-Journal)
+### [Final Project](https://github.com/kjhopp/sec-335/wiki/Final-Project)
